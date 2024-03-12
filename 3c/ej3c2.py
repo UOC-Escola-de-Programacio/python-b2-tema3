@@ -39,12 +39,14 @@ books_with_reading_time: List[Dict] = list(
     map(lambda book: {**book, "reading_time": }, books)
 )
 
-save_directory: str = path / "data/output"
-if not os.path.exists(save_directory):
-    os.makedirs(save_directory)
 
-with open(f"{save_directory}/books_with_reading_time.json", "w") as file:
-    json.dump({"books": books_with_reading_time}, file)
+# Para probar el código, descomenta las siguientes líneas
+# save_directory: str = path / "data/output"
+# if not os.path.exists(save_directory):
+#     os.makedirs(save_directory)
 
-for book in books_with_reading_time[:3]:
-    print(book)
+# with open(f"{save_directory}/books_with_reading_time.json", "w") as file:
+#     json.dump({"books": books_with_reading_time}, file)
+
+# for book in books_with_reading_time[:3]:
+#     print(book)

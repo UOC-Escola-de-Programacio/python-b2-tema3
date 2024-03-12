@@ -143,9 +143,9 @@ def subtract(a: int, b: int) -> int:
 def multiply(a: int, b: int) -> int:
     return a * b
 
-
-if __name__ == "__main__":
-    print("Addition:", add(2, 3))
-    print("Subtraction:", subtract(10, 5))
-    print("Multiplication:", multiply(2, 4))
-    print("Logs saved in:", log_directory)
+# Para probar el código, descomenta las siguientes líneas
+# if __name__ == "__main__":
+#     print("Addition:", add(2, 3))
+#     print("Subtraction:", subtract(10, 5))
+#     print("Multiplication:", multiply(2, 4))
+#     print("Logs saved in:", log_directory)

@@ -74,14 +74,15 @@ def df_to_excel(df: pd.DataFrame, filename: str) -> Tuple[pd.DataFrame, Dict[str
     return loaded_df, params
 
 
-if __name__ == "__main__":
-    path = Path(__file__).parent
-    test_csv_filename = path / "data/german_credit_data.csv"
-    df_credit = pd.read_csv(test_csv_filename)
-    df_from_json, used_params_json = df_to_json(
-        df_credit, "data/output/df_to_json_credit.json"
-    )
-    df_from_csv, used_params_csv = df_to_csv(
-        df_credit, "data/output/df_to_csv_credit.csv"
-    )
-    df_from_excel, used_params_excel = df_to_excel(df_credit, "data/output/credit.xlsx")
+# Para probar el código, descomenta las siguientes líneas
+# if __name__ == "__main__":
+#     path = Path(__file__).parent
+#     test_csv_filename = path / "data/german_credit_data.csv"
+#     df_credit = pd.read_csv(test_csv_filename)
+#     df_from_json, used_params_json = df_to_json(
+#         df_credit, "data/output/df_to_json_credit.json"
+#     )
+#     df_from_csv, used_params_csv = df_to_csv(
+#         df_credit, "data/output/df_to_csv_credit.csv"
+#     )
+#     df_from_excel, used_params_excel = df_to_excel(df_credit, "data/output/credit.xlsx")

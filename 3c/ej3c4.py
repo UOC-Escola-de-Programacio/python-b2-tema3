@@ -32,11 +32,12 @@ vip_discount = partial(apply_discount, discount=)
 new_customer_discount = partial(apply_discount, discount=)
 
 
-if __name__ == "__main__":
-    original_price = 100
-    vip_price = vip_discount(original_price)
-    new_customer_price = new_customer_discount(original_price)
+# Para probar el código, descomenta las siguientes líneas
+# if __name__ == "__main__":
+#     original_price = 100
+#     vip_price = vip_discount(original_price)
+#     new_customer_price = new_customer_discount(original_price)
 
-    print(f"Original Price: {original_price}")
-    print(f"VIP Price: {vip_price}")
-    print(f"New Customer Price: {new_customer_price}")
+#     print(f"Original Price: {original_price}")
+#     print(f"VIP Price: {vip_price}")
+#     print(f"New Customer Price: {new_customer_price}")

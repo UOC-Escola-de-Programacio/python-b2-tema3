@@ -31,6 +31,6 @@ filter_temperatures_celsius = list(filter(lambda x:))
 convert_to_fahrenheit = lambda celsius: 
 temperatures_fahrenheit = list(map())
 
-# Print the original and converted lists
-print("Temperatures in Celsius:", temperatures_celsius)
-print("Temperatures in Fahrenheit:", temperatures_fahrenheit)
+# Para probar el código, descomenta las siguientes líneas
+# print("Temperatures in Celsius:", temperatures_celsius)
+# print("Temperatures in Fahrenheit:", temperatures_fahrenheit)

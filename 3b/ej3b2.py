@@ -74,10 +74,11 @@ def load_and_describe_csv(filename: str) -> pd.DataFrame:
     return dataframe.describe()
 
 
-if __name__ == "__main__":
-    path_parent = Path(__file__).parent
-    FILENAME_PATH = path_parent / 'data/german_credit_data.csv'
-    dataframe_credit = load_csv(FILENAME_PATH)
-    print(dataframe_credit.head(1))
-    description = load_and_describe_csv(FILENAME_PATH)
-    print(description)
+# Para probar el código, descomenta las siguientes líneas
+# if __name__ == "__main__":
+#     path_parent = Path(__file__).parent
+#     FILENAME_PATH = path_parent / 'data/german_credit_data.csv'
+#     dataframe_credit = load_csv(FILENAME_PATH)
+#     print(dataframe_credit.head(1))
+#     description = load_and_describe_csv(FILENAME_PATH)
+#     print(description)
