@@ -1,4 +1,4 @@
-# Tema 3. Trabajo con datos en Python
+# Tema 3. Patrones de diseño de software en Python
 
 ## 🗒️ Requisitos
 
