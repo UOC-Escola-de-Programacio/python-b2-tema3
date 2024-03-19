@@ -35,14 +35,8 @@ def measure_time(func: Callable) -> Callable:
     """
 
     def wrapper(*args, **kwargs) -> Tuple[Any, float]:
-        start_time =
-        result = func(*args, **kwargs)
-        end_time =
-        execution_time =
-        print(f"Execution time of {func.__name__}: {execution_time:.4f} seconds.")
-        return result, execution_time
-
-    return wrapper
+        # Write here your code
+        pass
 
 
 @measure_time

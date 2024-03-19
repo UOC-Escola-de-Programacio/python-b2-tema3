@@ -25,7 +25,8 @@ from functools import partial
 
 def apply_discount(price: float, discount: float) -> float:
     """Applies a discount to the price and returns the final price."""
-    return 
+    # Write here your code
+    pass 
 
 
 vip_discount = partial(apply_discount, discount=)

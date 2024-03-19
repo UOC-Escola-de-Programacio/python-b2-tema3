@@ -48,9 +48,8 @@ class Product(ABC):
     @price.setter
     def price(self, value: float) -> None:
         """Setter for price, ensures the price is not negative."""
-        if value <:
-            raise ValueError("Price cannot be negative.")
-        self.
+        # Write here your code
+        pass
 
 
 class Book(Product):
@@ -88,12 +87,13 @@ class Order:
 
     def add_product(self, product: Product) -> None:
         """Adds a product to the order."""
-        self.
-
+        # Write here your code
+        pass
+    
     def calculate_total(self) -> float:
         """Calculates the total price of all products in the order."""
-        return sum()
-
+        # Write here your code
+        pass
 
 # Para probar el código, descomenta las siguientes líneas
 # if __name__ == "__main__":
